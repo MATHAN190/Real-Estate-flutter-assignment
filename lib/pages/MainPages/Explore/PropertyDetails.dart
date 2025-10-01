@@ -67,7 +67,7 @@ class _DetailsState extends State<Details> {
               titlePadding: EdgeInsets.only(left: 10, bottom: 15, right: 60),
               title: Text(
                 widget.property.name,
-                style: TextStyle(shadows: [Shadow(blurRadius: 5)]),
+                style: TextStyle(color: Colors.white),
               ),
               background: Stack(
                 fit: StackFit.expand,
@@ -423,6 +423,7 @@ class _DetailsState extends State<Details> {
               ),
               SizedBox(width: 80),
               Container(
+                margin: EdgeInsets.only(right: 20),
                 padding: EdgeInsets.all(8),
                 height: 60,
                 width: 130,

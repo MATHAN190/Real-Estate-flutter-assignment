@@ -111,7 +111,7 @@ class _ServiceDetailPageState extends State<ServiceDetailPage> {
                 ),
                 title: Text(
                   widget.service.name,
-                  style: const TextStyle(shadows: [Shadow(blurRadius: 5)]),
+                  style: const TextStyle(color: Colors.white),
                 ),
                 background: Stack(
                   fit: StackFit.expand,
